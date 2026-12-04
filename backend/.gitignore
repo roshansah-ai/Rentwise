@@ -1,0 +1,13 @@
+.idea/
+*.iml
+target/
+node_modules/
+.angular/
+dist/
+coverage/
+.classpath
+.project
+.settings/
+classpath.txt
+*.log
+.env
